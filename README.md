@@ -16,7 +16,7 @@ A simple, interactive front-end web game of Rock, Paper, Scissors played against
 ## 🚀 How to Play
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/bharathkumar7733/rock-papers.git
+   git clone https://github.com/bharathkumar7733/rock-paper-scissors-game.git
    ```
 2. Open `index.html` in your web browser.
 3. Click a choice and try to beat the computer!
